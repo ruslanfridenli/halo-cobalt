@@ -19,3 +19,4 @@
 - patch 24 — halo cobalt — unit forge
 - patch 25 — halo cobalt — unit forge
 - patch 26 — halo cobalt — unit forge
+- patch 27 — halo cobalt — unit forge
