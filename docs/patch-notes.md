@@ -2,3 +2,4 @@
 - patch 7 — halo cobalt — unit forge
 - patch 8 — halo cobalt — unit forge
 - patch 9 — halo cobalt — unit forge
+- patch 10 — halo cobalt — unit forge
