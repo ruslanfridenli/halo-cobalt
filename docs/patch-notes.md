@@ -35,3 +35,4 @@
 - patch 40 — halo cobalt — unit forge
 - patch 41 — halo cobalt — unit forge
 - patch 42 — halo cobalt — unit forge
+- patch 43 — halo cobalt — unit forge
